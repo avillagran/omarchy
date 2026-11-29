@@ -11,7 +11,7 @@ set -euo pipefail
 # Manifest: "id|PR URL|installer URL (pinned to a tag or commit)|sha256 of installer"
 # Order matters: install runs top to bottom, uninstall bottom to top.
 MANIFEST=(
-  "dock-previews|https://github.com/omacom/omarchy/pull/18712|https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.0/install.sh|ccaae84f5933330a5670e250e2561f01000e5d047f71d41796eacbc7208a3773"
+  "dock-previews|https://github.com/omacom/omarchy/pull/18712|https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.1/install.sh|c1d192d3d0bcd3b592dc0c09e587aea02a19740e4beb326047fcb9185b9f2e46"
 )
 
 usage() {

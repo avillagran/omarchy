@@ -18,7 +18,7 @@ These are pending upstream pull requests, installable as reversible overlays on 
 
 | Patch | PR | Supported Omarchy | Install | Remove |
 | --- | --- | --- | --- | --- |
-| Dock window previews and slanted indicators | [omacom/omarchy#18712](https://github.com/omacom/omarchy/pull/18712) | 4.5.0, 4.6.0-rc1, quattro (patched when it applies cleanly) | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.0/install.sh \| bash` | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.0/install.sh \| bash -s -- --uninstall` |
+| Dock window previews and slanted indicators | [omacom/omarchy#18712](https://github.com/omacom/omarchy/pull/18712) | 4.5.0, 4.6.0-rc1, quattro (patched when it applies cleanly) | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.1/install.sh \| bash` | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.1/install.sh \| bash -s -- --uninstall` |
 
 Install all:
 

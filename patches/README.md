@@ -7,7 +7,7 @@ and can be removed again.
 
 | Patch | PR | Supported Omarchy | Install | Remove |
 | --- | --- | --- | --- | --- |
-| `dock-previews` | [omacom/omarchy#18712](https://github.com/omacom/omarchy/pull/18712) (live dock window previews, slanted window indicators) | Omarchy 4.5.0, 4.6.0-rc1, quattro (patched when it applies cleanly) | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.0/install.sh \| bash` | same command with `\| bash -s -- --uninstall` |
+| `dock-previews` | [omacom/omarchy#18712](https://github.com/omacom/omarchy/pull/18712) (live dock window previews, slanted window indicators) | Omarchy 4.5.0, 4.6.0-rc1, quattro (patched when it applies cleanly) | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.1/install.sh \| bash` | same command with `\| bash -s -- --uninstall` |
 
 ## Aggregate installer
 
