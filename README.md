@@ -12,6 +12,26 @@ place, see [docs/upgrade-to-quattro.md](docs/upgrade-to-quattro.md).
 
 ---
 
+## Patches from my open pull requests
+
+These are pending upstream pull requests, installable as reversible overlays on an existing Omarchy without rebuilding it.
+
+| Patch | PR | Supported Omarchy | Install | Remove |
+| --- | --- | --- | --- | --- |
+| Dock window previews and slanted indicators | [omacom/omarchy#18712](https://github.com/omacom/omarchy/pull/18712) | 4.5.0, quattro `ac6cb9c` | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.1.1/install.sh \| bash` | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.1.1/install.sh \| bash -s -- --uninstall` |
+
+Install all:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy/quattro/patches/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy/quattro/patches/install.sh | bash -s -- --check
+curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy/quattro/patches/install.sh | bash -s -- --uninstall
+```
+
+Package upgrades may replace the patched files; re-run the installer afterwards. See [patches/README.md](patches/README.md) for details and the patch convention.
+
+---
+
 ## Before you begin
 
 - A recent backup of macOS (Time Machine or similar).
