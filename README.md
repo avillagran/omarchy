@@ -19,7 +19,7 @@ These are pending upstream pull requests, installable as reversible overlays on 
 | Patch | PR | Supported Omarchy | Install | Remove |
 | --- | --- | --- | --- | --- |
 | Dock window previews and slanted indicators | [omacom/omarchy#18712](https://github.com/omacom/omarchy/pull/18712) | 4.5.0, 4.6.0-rc1, 4.6.0-rc2, quattro (patched when it applies cleanly) | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.2/install.sh \| bash` | `curl -fsSL https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.2/install.sh \| bash -s -- --uninstall` |
-| Gliff server CPU/RAM optimization & Apple Silicon lazy decode | [omacom/gliff#208](https://github.com/omacom/gliff/pull/208) | gliff 0.5.0, 0.5.1 (`x86_64` & `aarch64`) | `curl -fsSL https://raw.githubusercontent.com/avillagran/gliff/gliff-perf-installer-v1/install.sh \| bash` | `curl -fsSL https://raw.githubusercontent.com/avillagran/gliff/gliff-perf-installer-v1/install.sh \| bash -s -- --uninstall` |
+| Gliff server CPU/RAM optimization & Apple Silicon lazy decode | [omacom/gliff#208](https://github.com/omacom/gliff/pull/208) | gliff 0.5.0, 0.5.1 (`x86_64` & `aarch64`) | `curl -fsSL https://raw.githubusercontent.com/avillagran/gliff/gliff-perf-installer-v2/install.sh \| bash` | `curl -fsSL https://raw.githubusercontent.com/avillagran/gliff/gliff-perf-installer-v2/install.sh \| bash -s -- --uninstall` |
 
 Install all:
 

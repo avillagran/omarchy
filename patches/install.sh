@@ -12,7 +12,7 @@ set -euo pipefail
 # Order matters: install runs top to bottom, uninstall bottom to top.
 MANIFEST=(
   "dock-previews|https://github.com/omacom/omarchy/pull/18712|https://raw.githubusercontent.com/avillagran/omarchy-dock/v0.2.2/install.sh|6079e2f446427a8b7e7c5fb26a600a96d5b6a3c7cc1564cfe8f33efbc27f5e73"
-  "gliff-perf|https://github.com/omacom/gliff/pull/208|https://raw.githubusercontent.com/avillagran/gliff/gliff-perf-installer-v1/install.sh|197f947cc72d932f4d55239b9d98ba20e7a203bf35b5b9ce88e1742b9bf0fa14"
+  "gliff-perf|https://github.com/omacom/gliff/pull/208|https://raw.githubusercontent.com/avillagran/gliff/gliff-perf-installer-v2/install.sh|ea6fde6e2e4680c44fc09ebc3fe2a6c9b65ff213cf58ad909c49e876dcae0b29"
 )
 
 usage() {
