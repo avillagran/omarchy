@@ -40,6 +40,8 @@ Item {
   readonly property bool popupOpen: (menuOpen || historyOpen) && confirmation === ""
   property string subtitleUserText: ""
   property string subtitleAssistantText: ""
+  property double speechStartedAtMs: 0
+  property var speechWordStartsMs: []
   property var historyEntries: []
   property string liveNotifRaw: ""
   property string historyNotifRaw: ""
@@ -309,7 +311,11 @@ Item {
           subtitleUserText = next.userText
           subtitleAssistantText = ""
         }
-        if (next.spokenText !== "" && !next.isFiller) subtitleAssistantText = next.spokenText
+        if (next.spokenText !== "" && !next.isFiller) {
+          speechWordStartsMs = next.replyText === "" ? next.speechWordStartsMs : []
+          speechStartedAtMs = next.speechStartedAtMs
+          subtitleAssistantText = next.spokenText
+        }
       }
     }
     confirmation = next.confirmation
